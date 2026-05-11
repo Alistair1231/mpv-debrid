@@ -1,0 +1,39 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "filesystem": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/al/Documents/ProgStuff/mpv-debrid",
+        "/home/al/.config/mpv",
+        "/home/al/dotfiles/All/mpv/.config/mpv"
+      ],
+      "enabled": true
+    },
+    "git": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "mcp-server-git",
+        "--repository",
+        "/home/al/Documents/ProgStuff/mpv-debrid"
+      ],
+      "enabled": true
+    },
+    "shell": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "shell-command-mcp"
+      ],
+      "enabled": true,
+      "environment": {
+        "ALLOWED_COMMANDS": "ls,cat,pwd,grep,find,git,lua,luacheck,stylua,busted,mpv,curl"
+      }
+    }
+  }
+}

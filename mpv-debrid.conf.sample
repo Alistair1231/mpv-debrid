@@ -1,0 +1,26 @@
+# Provider selection: auto, alldebrid, realdebrid
+# auto = try providers in order from debrid_provider_order
+debrid_provider=auto
+
+# Provider order used when debrid_provider=auto
+debrid_provider_order=alldebrid,realdebrid
+
+# AllDebrid API key: https://alldebrid.com/apikeys/
+alldebrid_token=YOUR_ALLDEBRID_TOKEN
+
+# Real-Debrid API token: https://real-debrid.com/apitoken
+realdebrid_token=YOUR_REALDEBRID_TOKEN
+
+# Prefer provider streaming links (HLS/transcode) when available
+# no = use direct download link instead
+prefer_streaming=yes
+
+# Seconds between torrent status checks
+poll_interval=5
+
+# Max seconds to wait for torrent completion
+torrent_timeout=3600
+
+# Comma-separated media file extensions
+# Set to "all" to treat every file as media
+media_extensions=mkv,mp4,avi,webm,mov,m4v,ts,m2ts,mpg,mpeg,wmv
